@@ -26,7 +26,8 @@ jobs:
           architecture: 'x64'
 
       - name: 패키지 및 PyInstaller 설치
-        run: pip install --only-binary=:all: -r requirements.txt PyInstaller==6.16.0
+        run: |
+          pip install --only-binary=:all: -r requirements.txt PyInstaller==6.16.0
 
       - name: PyInstaller 빌드
         env:
