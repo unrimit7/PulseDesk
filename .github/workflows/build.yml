@@ -1,0 +1,75 @@
+name: Windows 실행 파일 빌드 및 릴리즈
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: '릴리즈 버전 (예: v1.0.0)'
+        required: true
+        default: 'v1.0.0'
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: windows-latest
+
+    steps:
+      - name: 소스 체크아웃
+        uses: actions/checkout@v4
+
+      - name: Python 3.12 (x64) 설정
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          architecture: 'x64'
+
+      - name: 패키지 및 PyInstaller 설치
+        run: pip install --only-binary=:all: -r requirements.txt PyInstaller==6.16.0
+
+      - name: PyInstaller 빌드
+        env:
+          PYTHONHASHSEED: '0'
+          SOURCE_DATE_EPOCH: '1735689600'
+          PYTHONPATH: ''
+          PYTHONHOME: ''
+        run: python -m PyInstaller --clean --noconfirm --distpath build/dist PulseDesk.spec
+
+      - name: 빌드 결과 확인
+        run: |
+          if (-not (Test-Path "build/dist/PulseDesk/PulseDesk.exe")) {
+            Write-Error "PulseDesk.exe 빌드 실패"
+            exit 1
+          }
+          Write-Output "빌드 성공: build/dist/PulseDesk/PulseDesk.exe"
+        shell: pwsh
+
+      - name: ZIP 패키지 생성
+        shell: pwsh
+        run: |
+          Copy-Item README.md build/dist/PulseDesk/README.md
+          $zip = "PulseDesk-${{ inputs.version }}-win-x64.zip"
+          Compress-Archive -Path "build/dist/PulseDesk/*" -DestinationPath $zip
+          Write-Output "ZIP 생성 완료: $zip"
+          (Get-Item $zip).Length / 1MB | ForEach-Object { Write-Output ("크기: {0:F1} MB" -f $_) }
+
+      - name: GitHub Release 생성 및 업로드
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ inputs.version }}
+          name: PulseDesk ${{ inputs.version }}
+          body: |
+            ## PulseDesk ${{ inputs.version }}
+
+            ### 설치 방법 (Python 불필요)
+            1. 아래 `PulseDesk-${{ inputs.version }}-win-x64.zip` 을 다운로드합니다.
+            2. ZIP을 원하는 폴더에 압축 해제합니다.
+            3. `PulseDesk.exe` 를 더블클릭합니다.
+            4. 기본 브라우저가 열리면서 대시보드가 표시됩니다.
+
+            > `PulseDesk.exe` 와 `_internal` 폴더는 같은 위치에 두어야 합니다.
+            > Python, Node.js 설치 불필요합니다.
+          files: PulseDesk-${{ inputs.version }}-win-x64.zip
+          draft: false
+          prerelease: false
