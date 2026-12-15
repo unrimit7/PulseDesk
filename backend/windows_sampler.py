@@ -13,22 +13,33 @@ CORE = {
     'system', 'registry', 'smss.exe',
     # 보안/인증
     'csrss.exe', 'wininit.exe', 'winlogon.exe', 'lsass.exe', 'lsm.exe',
+    'consent.exe', 'logonui.exe', 'userinit.exe',
     # 서비스 관리
-    'services.exe', 'svchost.exe', 'spoolsv.exe',
+    'services.exe', 'svchost.exe', 'spoolsv.exe', 'msdtc.exe',
     # UI/셸
     'dwm.exe', 'explorer.exe', 'sihost.exe', 'ctfmon.exe',
     'taskhostw.exe', 'taskhost.exe',
+    'shellexperiencehost.exe', 'startmenuexperiencehost.exe',
+    'applicationframehost.exe', 'textinputhost.exe', 'lockapp.exe',
     # 디바이스/드라이버
-    'fontdrvhost.exe', 'audiodg.exe',
+    'fontdrvhost.exe', 'audiodg.exe', 'wudfhost.exe',
     # Windows 구성 요소
     'dllhost.exe', 'conhost.exe', 'runtimebroker.exe',
+    'rundll32.exe', 'msiexec.exe',
+    'wmiprvse.exe', 'wmiapsrv.exe',
+    'backgroundtaskhost.exe', 'mobsync.exe', 'wsmprovhost.exe',
+    # 오류 보고
+    'werfault.exe', 'wermgr.exe',
     # 검색
     'searchindexer.exe', 'searchhost.exe', 'searchapp.exe',
+    'searchprotocolhost.exe', 'searchfilterhost.exe',
     # Defender/보안
-    'msmpeng.exe', 'mssense.exe', 'nissrv.exe',
+    'msmpeng.exe', 'mssense.exe', 'nissrv.exe', 'mpcmdrun.exe',
+    'smartscreen.exe', 'sgrmbroker.exe',
     'securityhealthservice.exe', 'securityhealthsystray.exe',
     # 업데이트/Office
     'trustedinstaller.exe', 'wuauclt.exe', 'musnotification.exe',
+    'tiworker.exe', 'usocoreworker.exe', 'compattelrunner.exe',
     'officeclicktorun.exe',
     # 네트워크
     'wlanext.exe',
@@ -40,25 +51,41 @@ CORE_STRICT = {
     'svchost.exe', 'dwm.exe', 'smss.exe', 'lsm.exe', 'spoolsv.exe',
     'fontdrvhost.exe', 'sihost.exe', 'ctfmon.exe', 'taskhostw.exe',
     'audiodg.exe', 'conhost.exe', 'dllhost.exe', 'runtimebroker.exe',
+    'rundll32.exe', 'msiexec.exe', 'consent.exe', 'logonui.exe',
+    'userinit.exe', 'werfault.exe', 'wermgr.exe', 'smartscreen.exe',
+    'searchprotocolhost.exe', 'searchfilterhost.exe',
 }
 
 APP_LOGOS = {
     # 편집기/IDE
-    'notepad.exe': 'app', 'notepad++.exe': 'app',
+    'notepad.exe': 'app', 'notepad++.exe': 'app', 'wordpad.exe': 'app',
     'code.exe': 'code', 'cursor.exe': 'code', 'devenv.exe': 'app',
+    'sublime_text.exe': 'app', 'atom.exe': 'app',
     # 브라우저
     'chrome.exe': 'chrome', 'msedge.exe': 'edge', 'firefox.exe': 'app',
     'brave.exe': 'app', 'opera.exe': 'app', 'whale.exe': 'app',
     # 오피스/생산성
     'outlook.exe': 'app', 'winword.exe': 'app', 'excel.exe': 'app',
     'powerpnt.exe': 'app', 'onenote.exe': 'app',
+    'msaccess.exe': 'app', 'mspub.exe': 'app',
     # 커뮤니케이션
     'teams.exe': 'app', 'slack.exe': 'app', 'discord.exe': 'app',
-    'zoom.exe': 'app', 'kakaotalk.exe': 'app',
+    'zoom.exe': 'app', 'kakaotalk.exe': 'app', 'line.exe': 'app',
+    'telegram.exe': 'app', 'skype.exe': 'app',
     # 미디어
-    'spotify.exe': 'spotify', 'vlc.exe': 'app',
+    'spotify.exe': 'spotify', 'vlc.exe': 'app', 'wmplayer.exe': 'app',
+    'obs64.exe': 'app', 'obs.exe': 'app',
+    # 개발/터미널
+    'powershell.exe': 'terminal', 'pwsh.exe': 'terminal',
+    'cmd.exe': 'terminal', 'wt.exe': 'terminal',
+    'python.exe': 'app', 'python3.exe': 'app', 'node.exe': 'app',
+    # 클라우드/동기화
+    'onedrive.exe': 'app', 'dropbox.exe': 'app', 'googledrivefs.exe': 'app',
+    # 게임/런처
+    'steam.exe': 'app', 'epicgameslauncher.exe': 'app',
     # 유틸리티
     'calc.exe': 'app', 'calculatorapp.exe': 'app', 'mspaint.exe': 'app',
+    'mstsc.exe': 'app', '7zfm.exe': 'app', 'winrar.exe': 'app',
 }
 
 FIELDS = ['pid', 'name', 'create_time', 'cpu_times', 'memory_info', 'status', 'username', 'exe']
