@@ -27,8 +27,9 @@ CORE = {
     # Defender/보안
     'msmpeng.exe', 'mssense.exe', 'nissrv.exe',
     'securityhealthservice.exe', 'securityhealthsystray.exe',
-    # 업데이트
+    # 업데이트/Office
     'trustedinstaller.exe', 'wuauclt.exe', 'musnotification.exe',
+    'officeclicktorun.exe',
     # 네트워크
     'wlanext.exe',
 }
