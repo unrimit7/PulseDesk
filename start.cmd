@@ -9,6 +9,10 @@ if not exist "requirements.txt" goto incomplete
 if not exist "dist\index.html" goto incomplete
 if not exist "dist\assets\" goto incomplete
 
+rem --- 중복 실행 방지: 기존 인스턴스가 있으면 조용히 종료 ---
+powershell -NoProfile -Command "Get-CimInstance Win32_Process -Filter \"name='python.exe' OR name='pythonw.exe'\" | Where-Object CommandLine -like '*run_local*' | ForEach-Object { Stop-Process -Id $_.ProcessId -Force -ErrorAction SilentlyContinue }" >nul 2>&1
+powershell -NoProfile -Command "Get-Process PulseDesk -ErrorAction SilentlyContinue | Stop-Process -Force -ErrorAction SilentlyContinue" >nul 2>&1
+
 set "CHECK_PY=import sys, sysconfig; raise SystemExit(not (sys.version_info[:2] >= (3,11) and sysconfig.get_platform() == 'win-amd64'))"
 set "VENV=.venv\Scripts\python.exe"
 if exist "%VENV%" goto check_venv
