@@ -1,0 +1,490 @@
+[
+  {
+    "pid": 12480,
+    "started": 1797316800,
+    "name": "Google Chrome",
+    "logo": "chrome",
+    "category": "app",
+    "importance": "optional",
+    "cpu": 8.4,
+    "memory": 1248.6,
+    "status": "running",
+    "reason": "사용자가 실행한 애플리케이션 또는 보조 프로세스입니다. 작업을 저장한 후 중지할 수 있습니다.",
+    "actions": [
+      "pause",
+      "terminate",
+      "restart"
+    ]
+  },
+  {
+    "pid": 4612,
+    "started": 1797316845,
+    "name": "Windows Explorer",
+    "logo": "explorer",
+    "category": "system",
+    "importance": "essential",
+    "cpu": 2.1,
+    "memory": 186.4,
+    "status": "running",
+    "reason": "운영체제의 핵심 기능 또는 보안을 담당합니다. 시스템 안정을 위해 제어가 잠겨 있습니다.",
+    "actions": []
+  },
+  {
+    "pid": 8936,
+    "started": 1797316890,
+    "name": "Visual Studio Code",
+    "logo": "code",
+    "category": "app",
+    "importance": "optional",
+    "cpu": 5.2,
+    "memory": 684.2,
+    "status": "running",
+    "reason": "사용자가 실행한 애플리케이션 또는 보조 프로세스입니다. 작업을 저장한 후 중지할 수 있습니다.",
+    "actions": [
+      "pause",
+      "terminate",
+      "restart"
+    ]
+  },
+  {
+    "pid": 2140,
+    "started": 1797316935,
+    "name": "Antimalware Service",
+    "logo": "shield",
+    "category": "system",
+    "importance": "essential",
+    "cpu": 1.6,
+    "memory": 214.8,
+    "status": "running",
+    "reason": "운영체제의 핵심 기능 또는 보안을 담당합니다. 시스템 안정을 위해 제어가 잠겨 있습니다.",
+    "actions": []
+  },
+  {
+    "pid": 10284,
+    "started": 1797316980,
+    "name": "Spotify",
+    "logo": "spotify",
+    "category": "app",
+    "importance": "optional",
+    "cpu": 1.2,
+    "memory": 328.5,
+    "status": "running",
+    "reason": "사용자가 실행한 애플리케이션 또는 보조 프로세스입니다. 작업을 저장한 후 중지할 수 있습니다.",
+    "actions": [
+      "pause",
+      "terminate",
+      "restart"
+    ]
+  },
+  {
+    "pid": 6284,
+    "started": 1797317025,
+    "name": "Adobe Update Service",
+    "logo": "adobe",
+    "category": "background",
+    "importance": "idle",
+    "cpu": 0.1,
+    "memory": 84.2,
+    "status": "running",
+    "reason": "예시 환경에서 실행할 작업이 없는 보조 서비스입니다. 관련 앱을 사용하지 않을 때 중지할 수 있습니다.",
+    "actions": [
+      "pause",
+      "terminate",
+      "restart"
+    ]
+  },
+  {
+    "pid": 13072,
+    "started": 1797317070,
+    "name": "Figma",
+    "logo": "figma",
+    "category": "app",
+    "importance": "optional",
+    "cpu": 1.8,
+    "memory": 418.3,
+    "status": "running",
+    "reason": "사용자가 실행한 애플리케이션 또는 보조 프로세스입니다. 작업을 저장한 후 중지할 수 있습니다.",
+    "actions": [
+      "pause",
+      "terminate",
+      "restart"
+    ]
+  },
+  {
+    "pid": 13084,
+    "started": 1797317115,
+    "name": "Discord",
+    "logo": "discord",
+    "category": "app",
+    "importance": "optional",
+    "cpu": 0.9,
+    "memory": 286.2,
+    "status": "running",
+    "reason": "사용자가 실행한 애플리케이션 또는 보조 프로세스입니다. 작업을 저장한 후 중지할 수 있습니다.",
+    "actions": [
+      "pause",
+      "terminate",
+      "restart"
+    ]
+  },
+  {
+    "pid": 13096,
+    "started": 1797317160,
+    "name": "Desktop Window Manager",
+    "logo": "windows",
+    "category": "system",
+    "importance": "essential",
+    "cpu": 0.7,
+    "memory": 94.6,
+    "status": "running",
+    "reason": "운영체제의 핵심 기능 또는 보안을 담당합니다. 시스템 안정을 위해 제어가 잠겨 있습니다.",
+    "actions": []
+  },
+  {
+    "pid": 13108,
+    "started": 1797317205,
+    "name": "Slack",
+    "logo": "slack",
+    "category": "app",
+    "importance": "optional",
+    "cpu": 0.4,
+    "memory": 246.8,
+    "status": "running",
+    "reason": "사용자가 실행한 애플리케이션 또는 보조 프로세스입니다. 작업을 저장한 후 중지할 수 있습니다.",
+    "actions": [
+      "pause",
+      "terminate",
+      "restart"
+    ]
+  },
+  {
+    "pid": 13120,
+    "started": 1797317250,
+    "name": "Windows Audio",
+    "logo": "windows",
+    "category": "system",
+    "importance": "essential",
+    "cpu": 0.3,
+    "memory": 24.8,
+    "status": "running",
+    "reason": "운영체제의 핵심 기능 또는 보안을 담당합니다. 시스템 안정을 위해 제어가 잠겨 있습니다.",
+    "actions": []
+  },
+  {
+    "pid": 13132,
+    "started": 1797317295,
+    "name": "Microsoft OneDrive",
+    "logo": "cloud",
+    "category": "background",
+    "importance": "optional",
+    "cpu": 0.2,
+    "memory": 82.3,
+    "status": "running",
+    "reason": "사용자가 실행한 애플리케이션 또는 보조 프로세스입니다. 작업을 저장한 후 중지할 수 있습니다.",
+    "actions": [
+      "pause",
+      "terminate",
+      "restart"
+    ]
+  },
+  {
+    "pid": 13144,
+    "started": 1797317340,
+    "name": "System",
+    "logo": "cpu",
+    "category": "system",
+    "importance": "essential",
+    "cpu": 0.2,
+    "memory": 12.4,
+    "status": "running",
+    "reason": "운영체제의 핵심 기능 또는 보안을 담당합니다. 시스템 안정을 위해 제어가 잠겨 있습니다.",
+    "actions": []
+  },
+  {
+    "pid": 13156,
+    "started": 1797317385,
+    "name": "Service Host",
+    "logo": "service",
+    "category": "system",
+    "importance": "essential",
+    "cpu": 0.1,
+    "memory": 42.1,
+    "status": "running",
+    "reason": "운영체제의 핵심 기능 또는 보안을 담당합니다. 시스템 안정을 위해 제어가 잠겨 있습니다.",
+    "actions": []
+  },
+  {
+    "pid": 13168,
+    "started": 1797317430,
+    "name": "Steam Client",
+    "logo": "steam",
+    "category": "app",
+    "importance": "optional",
+    "cpu": 0.1,
+    "memory": 165.2,
+    "status": "running",
+    "reason": "사용자가 실행한 애플리케이션 또는 보조 프로세스입니다. 작업을 저장한 후 중지할 수 있습니다.",
+    "actions": [
+      "pause",
+      "terminate",
+      "restart"
+    ]
+  },
+  {
+    "pid": 13180,
+    "started": 1797317475,
+    "name": "Microsoft Edge",
+    "logo": "edge",
+    "category": "app",
+    "importance": "optional",
+    "cpu": 0.2,
+    "memory": 254.6,
+    "status": "running",
+    "reason": "사용자가 실행한 애플리케이션 또는 보조 프로세스입니다. 작업을 저장한 후 중지할 수 있습니다.",
+    "actions": [
+      "pause",
+      "terminate",
+      "restart"
+    ]
+  },
+  {
+    "pid": 13192,
+    "started": 1797317520,
+    "name": "Font Driver Host",
+    "logo": "windows",
+    "category": "system",
+    "importance": "essential",
+    "cpu": 0.1,
+    "memory": 4.8,
+    "status": "running",
+    "reason": "운영체제의 핵심 기능 또는 보안을 담당합니다. 시스템 안정을 위해 제어가 잠겨 있습니다.",
+    "actions": []
+  },
+  {
+    "pid": 13204,
+    "started": 1797317565,
+    "name": "Windows Security",
+    "logo": "shield",
+    "category": "system",
+    "importance": "essential",
+    "cpu": 0.1,
+    "memory": 44.1,
+    "status": "running",
+    "reason": "운영체제의 핵심 기능 또는 보안을 담당합니다. 시스템 안정을 위해 제어가 잠겨 있습니다.",
+    "actions": []
+  },
+  {
+    "pid": 13216,
+    "started": 1797317610,
+    "name": "Runtime Broker",
+    "logo": "windows",
+    "category": "system",
+    "importance": "essential",
+    "cpu": 0.1,
+    "memory": 24.6,
+    "status": "running",
+    "reason": "운영체제의 핵심 기능 또는 보안을 담당합니다. 시스템 안정을 위해 제어가 잠겨 있습니다.",
+    "actions": []
+  },
+  {
+    "pid": 13228,
+    "started": 1797317655,
+    "name": "Client Server Runtime",
+    "logo": "windows",
+    "category": "system",
+    "importance": "essential",
+    "cpu": 0.1,
+    "memory": 6.8,
+    "status": "running",
+    "reason": "운영체제의 핵심 기능 또는 보안을 담당합니다. 시스템 안정을 위해 제어가 잠겨 있습니다.",
+    "actions": []
+  },
+  {
+    "pid": 13240,
+    "started": 1797317700,
+    "name": "Local Security Authority",
+    "logo": "shield",
+    "category": "system",
+    "importance": "essential",
+    "cpu": 0.1,
+    "memory": 14.6,
+    "status": "running",
+    "reason": "운영체제의 핵심 기능 또는 보안을 담당합니다. 시스템 안정을 위해 제어가 잠겨 있습니다.",
+    "actions": []
+  },
+  {
+    "pid": 13252,
+    "started": 1797317745,
+    "name": "Windows Session Manager",
+    "logo": "windows",
+    "category": "system",
+    "importance": "essential",
+    "cpu": 0,
+    "memory": 2.1,
+    "status": "running",
+    "reason": "운영체제의 핵심 기능 또는 보안을 담당합니다. 시스템 안정을 위해 제어가 잠겨 있습니다.",
+    "actions": []
+  },
+  {
+    "pid": 13264,
+    "started": 1797317790,
+    "name": "Windows Logon",
+    "logo": "windows",
+    "category": "system",
+    "importance": "essential",
+    "cpu": 0,
+    "memory": 8.4,
+    "status": "running",
+    "reason": "운영체제의 핵심 기능 또는 보안을 담당합니다. 시스템 안정을 위해 제어가 잠겨 있습니다.",
+    "actions": []
+  },
+  {
+    "pid": 13276,
+    "started": 1797317835,
+    "name": "Windows Event Log",
+    "logo": "service",
+    "category": "system",
+    "importance": "essential",
+    "cpu": 0.1,
+    "memory": 18.2,
+    "status": "running",
+    "reason": "운영체제의 핵심 기능 또는 보안을 담당합니다. 시스템 안정을 위해 제어가 잠겨 있습니다.",
+    "actions": []
+  },
+  {
+    "pid": 13288,
+    "started": 1797317880,
+    "name": "Google Update",
+    "logo": "chrome",
+    "category": "background",
+    "importance": "idle",
+    "cpu": 0.1,
+    "memory": 28.4,
+    "status": "running",
+    "reason": "예시 환경에서 실행할 작업이 없는 보조 서비스입니다. 관련 앱을 사용하지 않을 때 중지할 수 있습니다.",
+    "actions": [
+      "pause",
+      "terminate",
+      "restart"
+    ]
+  },
+  {
+    "pid": 13300,
+    "started": 1797317925,
+    "name": "Creative Cloud Helper",
+    "logo": "adobe",
+    "category": "background",
+    "importance": "idle",
+    "cpu": 0.1,
+    "memory": 46.2,
+    "status": "running",
+    "reason": "예시 환경에서 실행할 작업이 없는 보조 서비스입니다. 관련 앱을 사용하지 않을 때 중지할 수 있습니다.",
+    "actions": [
+      "pause",
+      "terminate",
+      "restart"
+    ]
+  },
+  {
+    "pid": 13312,
+    "started": 1797317970,
+    "name": "Steam Client Bootstrapper",
+    "logo": "steam",
+    "category": "background",
+    "importance": "idle",
+    "cpu": 0.1,
+    "memory": 38.4,
+    "status": "running",
+    "reason": "예시 환경에서 실행할 작업이 없는 보조 서비스입니다. 관련 앱을 사용하지 않을 때 중지할 수 있습니다.",
+    "actions": [
+      "pause",
+      "terminate",
+      "restart"
+    ]
+  },
+  {
+    "pid": 13324,
+    "started": 1797318015,
+    "name": "Spotify Web Helper",
+    "logo": "spotify",
+    "category": "background",
+    "importance": "idle",
+    "cpu": 0,
+    "memory": 52.1,
+    "status": "running",
+    "reason": "예시 환경에서 실행할 작업이 없는 보조 서비스입니다. 관련 앱을 사용하지 않을 때 중지할 수 있습니다.",
+    "actions": [
+      "pause",
+      "terminate",
+      "restart"
+    ]
+  },
+  {
+    "pid": 13336,
+    "started": 1797318060,
+    "name": "Microsoft Edge Update",
+    "logo": "edge",
+    "category": "background",
+    "importance": "idle",
+    "cpu": 0,
+    "memory": 26.7,
+    "status": "running",
+    "reason": "예시 환경에서 실행할 작업이 없는 보조 서비스입니다. 관련 앱을 사용하지 않을 때 중지할 수 있습니다.",
+    "actions": [
+      "pause",
+      "terminate",
+      "restart"
+    ]
+  },
+  {
+    "pid": 13348,
+    "started": 1797318105,
+    "name": "Discord Helper",
+    "logo": "discord",
+    "category": "background",
+    "importance": "optional",
+    "cpu": 0.1,
+    "memory": 68.2,
+    "status": "running",
+    "reason": "사용자가 실행한 애플리케이션 또는 보조 프로세스입니다. 작업을 저장한 후 중지할 수 있습니다.",
+    "actions": [
+      "pause",
+      "terminate",
+      "restart"
+    ]
+  },
+  {
+    "pid": 13360,
+    "started": 1797318150,
+    "name": "Slack Helper",
+    "logo": "slack",
+    "category": "background",
+    "importance": "optional",
+    "cpu": 0.1,
+    "memory": 34.4,
+    "status": "running",
+    "reason": "사용자가 실행한 애플리케이션 또는 보조 프로세스입니다. 작업을 저장한 후 중지할 수 있습니다.",
+    "actions": [
+      "pause",
+      "terminate",
+      "restart"
+    ]
+  },
+  {
+    "pid": 13372,
+    "started": 1797318195,
+    "name": "Figma Agent",
+    "logo": "figma",
+    "category": "background",
+    "importance": "optional",
+    "cpu": 0.1,
+    "memory": 52.8,
+    "status": "running",
+    "reason": "사용자가 실행한 애플리케이션 또는 보조 프로세스입니다. 작업을 저장한 후 중지할 수 있습니다.",
+    "actions": [
+      "pause",
+      "terminate",
+      "restart"
+    ]
+  }
+]
